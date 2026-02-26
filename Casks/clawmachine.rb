@@ -3,7 +3,7 @@ cask "clawmachine" do
   name "clawmachine"
   desc "Kubernetes-native dashboard for AI bots"
   homepage "https://github.com/zackerydev/theclawmachine"
-  version "0.1.3"
+  version "0.1.6"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "clawmachine" do
   on_macos do
     on_intel do
       url "https://github.com/zackerydev/theclawmachine/releases/download/v#{version}/clawmachine_#{version}_darwin_amd64.tar.gz"
-      sha256 "61c9b41111ac0a5e54bfd58d137529acd907959589bc31fdf1195b4ad62e8748"
+      sha256 "acbd1d8f2417901d09447944f5073f38ded13825e046a2dadfb0b7952f62d21a"
     end
     on_arm do
       url "https://github.com/zackerydev/theclawmachine/releases/download/v#{version}/clawmachine_#{version}_darwin_arm64.tar.gz"
-      sha256 "9c4b41aa37b795522722dd111577e875e2482254af3826c32b76aba5bbf9c0cc"
+      sha256 "e68acd9ada9d3e85b2a9501bb898e575aec7778d57309f1470bd86d8c27f125f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/zackerydev/theclawmachine/releases/download/v#{version}/clawmachine_#{version}_linux_amd64.tar.gz"
-      sha256 "a587db7c17731c84f49ec24172ddb3ccd39c1c668f4e11eede9a06e36901a45e"
+      sha256 "ffcccf3eefad207b1b9fc6a8bdf5a086cbf29bd6d474096bff06842bcc6cd7be"
     end
     on_arm do
       url "https://github.com/zackerydev/theclawmachine/releases/download/v#{version}/clawmachine_#{version}_linux_arm64.tar.gz"
-      sha256 "d59e24ca60d39ee2fcc409de39f469e15d9c6f15b6b2a00fd3a5682d5472dd1f"
+      sha256 "951f6f596fdf8e08d03d4bc0686e9efe8d8678e6e2a3d3b7a9c8db3b9b124690"
     end
   end
 
